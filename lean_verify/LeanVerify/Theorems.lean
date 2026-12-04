@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms gaussq_reentrancy_blocked
+#print axioms gaussq_underpaid_rejected
+#print axioms gaussq_zero_owner_rejected
+#print axioms gaussq_mint_preserves_cap
+#print axioms gaussq_mint_conserves_supply_diff
+end LeanVerify
